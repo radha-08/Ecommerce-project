@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Practical Task
 
 This project is enhanced to:
@@ -22,3 +23,7 @@ Notes
 - Product list is stored under `products` in localStorage and initially fetched from Fake Store API.
 - Use "Refresh from API" to re-fetch and overwrite local products.
 - UI/UX: responsive cards for mobile, table for desktop, pagination, sorting, category filter, CSV export, Bootstrap styles, confirmation modal and toasts for actions
+=======
+# Ecommerce-project
+An eCommerce web app developed using React.js, showcasing reusable components, efficient state management, and REST API integration for real-time product data. Built with a mobile-first approach and optimized rendering for better performance.
+>>>>>>> e434e7d9ee681d1c8ce587f80a309b465e906999
